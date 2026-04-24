@@ -3,7 +3,7 @@
 A full-stack weather dashboard web application built for the EPL425 Internet Technologies course at the University of Cyprus.
 
 ## Live Demo
-https://students.cs.ucy.ac.cy/~gkasap01/425](https://students.cs.ucy.ac.cy/~gkasap01/425
+[https://students.cs.ucy.ac.cy/~gkasap01/425](https://students.cs.ucy.ac.cy/~gkasap01/425)
 
 ## Features
 
