@@ -41,5 +41,3 @@ https://students.cs.ucy.ac.cy/~gkasap01/425](https://students.cs.ucy.ac.cy/~gkas
 - [Nominatim](https://nominatim.org/) — Geocoding
 - [OpenWeatherMap](https://openweathermap.org/api) — Weather data & map layers
 - [AQICN](https://aqicn.org/api/) — Air quality data
-
-## 📁 Project Structure
